@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="containers">
+      <div class="darkButton">
+        <div class="darkButton__indicator"></div>
+      </div>
+
+      <div class="calculator">
+        <div class="inputWrap">
+          <input type="text" class="inputWrap__result" readonly />
+        </div>
+
+        <div class="buttonWrap">
+          <div class="buttonWrap__row clearfix">
+            <button class="button" action="clear">C</button>
+            <button class="button" action="negate"></button>
+            <button class="button" action="percent"></button>
+            <button class="button" action="divide"></button>
+          </div>
+
+          <div class="buttonWrap__row clearfix">
+            <button class="button _number">7</button>
+            <button class="button _number">8</button>
+            <button class="button _number">9</button>
+            <button class="button" action="multiplication"></button>
+          </div>
+
+          <div class="buttonWrap__row clearfix">
+            <button class="button _number">4</button>
+            <button class="button _number">5</button>
+            <button class="button _number">6</button>
+            <button class="button" action="minus"></button>
+          </div>
+
+          <div class="buttonWrap__row clearfix">
+            <button class="button _number">1</button>
+            <button class="button _number">2</button>
+            <button class="button _number">3</button>
+            <button class="button" action="plus"></button>
+          </div>
+
+          <div class="buttonWrap__row clearfix">
+            <button class="button _double _number">0</button>
+            <button class="button" action="point">.</button>
+            <button class="button" action="equality"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="social">
+      <ul class="socialList">
+        <li class="socialList__item">
+          <a href="#"
+            ><svg class="socialList__icon" width="20" height="20">
+              <circle cx="10" cy="10" r="8"></circle></svg
+          ></a>
+        </li>
+        <li class="socialList__item">
+          <a href="#"
+            ><svg class="socialList__icon" width="20" height="20">
+              <rect x="4" y="4" width="12" height="12"></rect></svg
+          ></a>
+        </li>
+      </ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
